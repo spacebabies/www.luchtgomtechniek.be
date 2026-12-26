@@ -44,7 +44,8 @@ export default async function handler(request, context) {
     "localhost"
   ]);
 
-  if (!allowedHosts.has(host)) {
+  const isPreview = /^[a-z0-9-]+--luchtgomtechniek\.netlify\.app$/.test(host);
+  if (!allowedHosts.has(host) && !isPreview) {
     return;
   }
 
