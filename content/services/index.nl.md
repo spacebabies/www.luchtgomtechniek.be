@@ -120,3 +120,5 @@ Zitten er hardnekkige verfresten op de gevel of is stofoverlast uit den boze? Da
 #### Voegwerk
 
 Moet de gevel ook opnieuw gevoegd worden? Zelf hebben we geen voegers in dienst. We werken wel samen met enkele vakmensen die de oude voegen uitkappen en de gevel opnieuw voegen. Zo kunnen we uw gevel van begin tot eind aanpakken.
+
+{{< grids/gallery pattern="gevels/*.jpg" >}}
