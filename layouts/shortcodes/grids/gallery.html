@@ -1,0 +1,20 @@
+{{ $layer := resources.Get "images/overlay.png" -}}
+
+<div class="splide" data-prev="{{ i18n "gallery.prev" }}" data-next="{{ i18n "gallery.next" }}" aria-label="{{ i18n "gallery.label" }}">
+  <div class="splide__track">
+    <ul class="splide__list">
+      {{ range .Page.Resources.Match (.Get "pattern") -}}
+        {{ $img := .Resize "x400" -}}
+        {{ $x := sub $img.Width 100 -}}
+        {{ $img := $img | images.Filter ( images.Overlay $layer $x 300 ) -}}
+        {{ $webp := $img.Resize (printf "%dx%d webp" $img.Width $img.Height) -}}
+        <li class="splide__slide">
+          <picture>
+            <source srcset="{{ $webp.RelPermalink }}" type="image/webp">
+            <img src="{{ $img.RelPermalink }}" alt="{{ $img.Title }}" width="{{ $img.Width }}" height="{{ $img.Height }}" loading="lazy">
+          </picture>
+        </li>
+      {{ end -}}
+    </ul>
+  </div>
+</div>

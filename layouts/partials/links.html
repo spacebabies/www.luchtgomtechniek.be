@@ -1,11 +1,12 @@
 {{ $opts := dict
   "outputStyle" "compressed"
   "enableSourceMap" (not hugo.IsDevelopment)
-  "targetPath" "css/main.css"
+  "targetPath" "css/site.css"
   "includePaths" (slice "node_modules")
 }}
 
-{{ with resources.Get "scss/main.scss" | toCSS $opts | fingerprint -}}
+{{ $site := resources.Get "scss/main.scss" | toCSS $opts -}}
+{{ with slice (resources.Get "css/splide-core.css") $site | resources.Concat "css/main.css" | fingerprint -}}
 <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
 {{ end }}
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>

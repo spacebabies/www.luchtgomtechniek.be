@@ -24,3 +24,11 @@ chat:
     other: "Nous sommes en ligne ! Cliquez pour chatter"
   button:
     other: Chatter avec nous
+
+gallery:
+  label:
+    other: Galerie de photos
+  prev:
+    other: Photo précédente
+  next:
+    other: Photo suivante

@@ -14,8 +14,8 @@
     "@fontsource/open-sans": "^4.5.10",
     "@fontsource/oswald": "^4.5.9",
     "@fontsource/roboto-slab": "^4.5.8",
-    "leaflet": "^1.9.4",
-    "swiper": "^9.1.1"
+    "@splidejs/splide": "^4.1.4",
+    "leaflet": "^1.9.4"
   },
   "devDependencies": {
     "eslint": "^8.19.0",

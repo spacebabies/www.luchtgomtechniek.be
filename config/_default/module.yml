@@ -1,6 +1,6 @@
 mounts:
-  - source: node_modules/swiper
-    target: assets/swiper
+  - source: node_modules/@splidejs/splide/dist/css/splide-core.min.css
+    target: assets/css/splide-core.css
   - source: assets
     target: assets
   - source: node_modules/@fontsource/open-sans

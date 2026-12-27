@@ -24,3 +24,11 @@ chat:
     other: "We zijn beschikbaar! Klik om te chatten"
   button:
     other: Chat met ons
+
+gallery:
+  label:
+    other: Fotogalerij
+  prev:
+    other: Vorige foto
+  next:
+    other: Volgende foto

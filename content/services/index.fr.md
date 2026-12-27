@@ -15,7 +15,7 @@ L'avantage de l'aérogommage, c'est son efficacité sur les surfaces fragiles. C
 
 Les petites griffes et les défauts de surface s'effacent souvent au passage. Combiné à nos finitions, on vous rend un escalier, un plancher ou une cuisine mis à blanc et prêts à l'emploi.
 
-{{< grids/swiper pattern="luchtgommen/*.jpg" >}}
+{{< grids/gallery pattern="luchtgommen/*.jpg" >}}
 
 ### Finition et Protection du Bois
 
@@ -27,7 +27,7 @@ Sur chaque chantier, on regarde ensemble ce qu'il faut comme finition. On ne tra
 
 Au final, vous avez un bois qui garde toute son authenticité et son caractère, tout en étant paré pour l'usure de tous les jours. Que ce soit un escalier où ça défile, de vieilles poutres ou un comptoir de bar massif, on met le bois en valeur avec une protection qui tient la route. C'est un travail qui reste propre et beau avec les années, peu importe ce qu'on lui fait subir.
 
-{{< grids/swiper pattern="houtafwerking/*.jpg" >}}
+{{< grids/gallery pattern="houtafwerking/*.jpg" >}}
 
 ### Sablage fin
 
@@ -37,7 +37,7 @@ On s'en sert pour décaper, faire sauter la rouille, l'ancienne peinture ou tout
 
 Comme ça ne chauffe presque pas, on sait traiter des tôles fines (acier, cuivre, inox, alu, zinc) et des pièces fragiles sans les déformer. Que ce soit des pièces de carrosserie ou de moto, de la pierre bleue, du verre ou des moulures, on garde tous les détails intacts. C'est du travail de précision qu'on fait dans les règles de l'art.
 
-{{< grids/swiper pattern="sand/*.jpg" >}}
+{{< grids/gallery pattern="sand/*.jpg" >}}
 
 ### Microbillage aux perles de verre
 
@@ -52,7 +52,7 @@ En plus de nettoyer, les billes viennent marteler la surface (c'est ce qu'on app
 
 Sur l'inox et l'aluminium, c'est souvent la finition définitive.
 
-{{< grids/swiper pattern="glass/*.jpg" >}}
+{{< grids/gallery pattern="glass/*.jpg" >}}
 
 ### Peinture à poudre
 
@@ -62,7 +62,7 @@ Le thermolaquage, ça donne le même rendu qu'une peinture liquide, mais c'est v
 
 Pour les pièces qui chauffent fort, comme les échappements de moto ou l'armement, on applique du CERAKOTE™. C'est un revêtement céramique technique ultra résistant qui encaisse les hautes températures sans broncher.
 
-{{< grids/swiper pattern="powdercoating/*.jpg" >}}
+{{< grids/gallery pattern="powdercoating/*.jpg" >}}
 
 ### Sablage du béton
 
@@ -78,4 +78,4 @@ On tourne aussi pas mal sur la rénovation de piscines. On décape les vieilles 
 
 Sur tous nos chantiers béton, on débarque avec l'équipement adéquat pour faire du beau boulot, proprement et en sécurité.
 
-{{< grids/swiper pattern="beton/*.jpg" >}}
+{{< grids/gallery pattern="beton/*.jpg" >}}

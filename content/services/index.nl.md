@@ -17,7 +17,7 @@ Het grootste voordeel van luchtgommen is de efficiëntie waarmee delicate opperv
 
 Zelfs kleine krassen en oneffenheden kunnen vaak verwijderd worden door te luchtgommen. Dankzij verschillende nabehandelingen kunnen wij objecten zoals trappen, deuren of zelfs een gehele werf gebruiksklaar opleveren.
 
-{{< grids/swiper pattern="luchtgommen/*.jpg" >}}
+{{< grids/gallery pattern="luchtgommen/*.jpg" >}}
 
 ### Nabehandeling van Hout
 
@@ -29,7 +29,7 @@ Voor elk project bepalen we in nauw overleg de best passende nabehandeling. We m
 
 Het resultaat is een oppervlak dat zijn authentieke, karaktervolle uitstraling behoudt en tegelijk bestand is tegen de harde dagelijkse praktijk. Intensief belopen trappen, historische balkenpartijen en robuuste balies krijgen een duurzame bescherming die het hout laat spreken zonder aan functionaliteit in te boeten. Zo investeert u in een afgewerkt product dat blijvend representatief is, ongeacht hoe zwaar de omgeving op de proef wordt gesteld.
 
-{{< grids/swiper pattern="houtafwerking/*.jpg" >}}
+{{< grids/gallery pattern="houtafwerking/*.jpg" >}}
 
 ### Fijn Zandstralen
 
@@ -39,7 +39,7 @@ Het resultaat is een oppervlak dat zijn authentieke, karaktervolle uitstraling b
 
 Het unieke voordeel van fijn zandstralen is de minimale hitteontwikkeling tijdens het proces. Dit maakt het bijzonder geschikt voor de behandeling van dun plaatwerk, fragiele componenten, auto- en motoronderdelen, natuursteen, spiegels, gietwerk, koper, en kunststoffen. Onze precisietechnieken zijn ontworpen om vervorming van het oppervlak te minimaliseren, zodat zelfs de fijnste details behouden blijven. Ons team benadert elk project met uiterste zorg en precisie.
 
-{{< grids/swiper pattern="sand/*.jpg" >}}
+{{< grids/gallery pattern="sand/*.jpg" >}}
 
 ### Glasparelstralen
 
@@ -53,7 +53,7 @@ Deze methode is bijzonder geschikt voor materialen zoals inox, koper, en alumini
 
 In de industriële sector wordt glasparelstralen vaak gebruikt om objecten zoals tanks, ketels, buizen, en appendages te verfraaien. Naast de esthetische meerwaarde, zorgt deze behandeling door het vergroten van de oppervlaktedichtheid ook voor een vereenvoudiging van het reinigings- en onderhoudsproces van de behandelde objecten.
 
-{{< grids/swiper pattern="glass/*.jpg" >}}
+{{< grids/gallery pattern="glass/*.jpg" >}}
 
 ### Poedercoaten
 
@@ -67,7 +67,7 @@ Poedercoaten is een industrieel proces dat een veel hardere en duurzamere afwerk
 
 Voor toepassingen die een hoge hittebestendigheid vereisen, zoals uitlaatsystemen of specifieke defensiecomponenten, bieden wij tevens de applicatie van CERAKOTE™. Deze robuuste coating behoudt zijn eigenschappen onder hoge temperatuurcondities en is daardoor zeer geschikt voor zware technische projecten.
 
-{{< grids/swiper pattern="powdercoating/*.jpg" >}}
+{{< grids/gallery pattern="powdercoating/*.jpg" >}}
 
 ### Betonstralen
 
@@ -83,4 +83,4 @@ Voor toepassingen die een hoge hittebestendigheid vereisen, zoals uitlaatsysteme
 
 Onze toewijding aan kwaliteit en veiligheid staat voorop bij elk project, waarbij we de nieuwste apparatuur en technieken inzetten om naar optimale resultaten te streven. Ons werk weerspiegelt een diep respect voor het milieu en de veiligheidsnormen, waarbij elk project met precisie en zorg wordt uitgevoerd.
 
-{{< grids/swiper pattern="beton/*.jpg" >}}
+{{< grids/gallery pattern="beton/*.jpg" >}}
