@@ -1,6 +1,21 @@
 import L from 'leaflet';
 import { cartoApiKey } from '../config/carto.js';
 
+function createPopup(item) {
+  const popup = document.createElement('div');
+  popup.className = 'map-popup';
+
+  const picture = item.querySelector('picture');
+  if (picture) popup.append(picture.cloneNode(true));
+
+  const text = document.createElement('p');
+  const title = document.createElement('strong');
+  title.textContent = item.querySelector('h3')?.textContent ?? '';
+  text.append(title, document.createElement('br'), item.querySelector('p')?.textContent ?? '');
+  popup.append(text);
+  return popup;
+}
+
 export function initLeaflet(container) {
   if (!container) return;
 
@@ -41,17 +56,7 @@ export function initLeaflet(container) {
           hasCoordinates = true;
           const marker = L.marker([parseFloat(lat), parseFloat(lng)]).addTo(map);
 
-          const title = item.querySelector('h3') ? item.querySelector('h3').innerText : '';
-          const description = item.querySelector('p') ? item.querySelector('p').innerText : '';
-          const picture = item.querySelector('picture') ? item.querySelector('picture').outerHTML : '';
-
-          // Bind a popup with project details
-          marker.bindPopup(`
-              <div class="map-popup">
-                  ${picture}
-                  <p><strong>${title}</strong><br>${description}</p>
-              </div>
-          `, {
+          marker.bindPopup(createPopup(item), {
               minWidth: 250,
               maxWidth: 300,
               keepInView: true // forces auto pan

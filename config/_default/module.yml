@@ -1,6 +1,10 @@
 mounts:
   - source: node_modules/@splidejs/splide/dist/css/splide-core.min.css
     target: assets/css/splide-core.css
+  - source: node_modules/leaflet/dist/leaflet.css
+    target: assets/css/leaflet.css
+  - source: node_modules/leaflet/dist/images
+    target: static/css/images
   - source: assets
     target: assets
   - source: node_modules/@fontsource/open-sans

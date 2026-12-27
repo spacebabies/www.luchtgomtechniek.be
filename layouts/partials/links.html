@@ -6,10 +6,9 @@
 }}
 
 {{ $site := resources.Get "scss/main.scss" | toCSS $opts -}}
-{{ with slice (resources.Get "css/splide-core.css") $site | resources.Concat "css/main.css" | fingerprint -}}
+{{ with slice (resources.Get "css/splide-core.css") $site (resources.Get "css/leaflet.css" | minify) | resources.Concat "css/main.css" | fingerprint -}}
 <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
 {{ end }}
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
 
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=202409">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=202409">
