@@ -512,3 +512,15 @@
   coordinates:
     lat: 50.984
     lng: 5.053
+
+- id: vakwerkhuis-slenaken
+  title:
+    nl: "Vakwerkhuis Slenaken"
+    fr: "Maison à colombages à Slenaken"
+  description:
+    nl: "Gevelbalken van een vakwerkhuis naturel gezet."
+    fr: "On a décapé les poutres de la façade pour retrouver la teinte naturelle du bois."
+  image: "images/portfolio/half-timbered-house-slenaken.jpg"
+  coordinates:
+    lat: 50.769
+    lng: 5.861
