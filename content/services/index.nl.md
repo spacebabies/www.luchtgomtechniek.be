@@ -122,3 +122,11 @@ Zitten er hardnekkige verfresten op de gevel of is stofoverlast uit den boze? Da
 Moet de gevel ook opnieuw gevoegd worden? Zelf hebben we geen voegers in dienst. We werken wel samen met enkele vakmensen die de oude voegen uitkappen en de gevel opnieuw voegen. Zo kunnen we uw gevel van begin tot eind aanpakken.
 
 {{< grids/gallery pattern="gevels/*.jpg" >}}
+
+### Parket en plankenvloeren
+
+Waar we aan een trap bezig zijn, ligt er vaak ook een eiken parketvloer of een dennenhouten plankenvloer. Zo zijn we ons ook gaan toeleggen op het renoveren van houten vloeren.
+
+Eerst bekijken we samen met u de vloer en bespreken we wat u ermee voor ogen hebt. Staan de planken hol of bol? Dat noemen we schoteling. Steken er nagels uit of ontbreken er planken? We spreken ook af wat we met de dorpels en plinten doen.
+
+Na het vlakken en schuren kunnen we een beschermlaag aanbrengen die het natuurlijke karakter van het hout mooi laat uitkomen.
