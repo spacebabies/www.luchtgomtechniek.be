@@ -64,18 +64,30 @@ Pour les pièces qui chauffent fort, comme les échappements de moto ou l'armeme
 
 {{< grids/gallery pattern="powdercoating/*.jpg" >}}
 
-### Sablage du béton
+### Béton
 
-Sabler du béton, c'est l'étape obligée pour rénover ou entretenir les bétons architectoniques ou lissés. Que ce soit pour rafraîchir des panneaux de façade préfabriqués, rendre un escalier extérieur antidérapant, effacer des tags ou préparer le cuvelage d'une piscine, on a les machines qu'il faut pour remettre la surface à neuf et prolonger sa durée de vie.
+C'est à la demande de plusieurs architectes et entrepreneurs qu'on s'est spécialisés dans l'aérogommage industriel. On a gardé toute la finesse de l'aérogommage, avec son abrasif à grain fin, et on a adapté le matériel pour travailler à grande échelle. Dans les anciens bâtiments industriels, on fait sauter le vieux plafonnage, la peinture et tout ce qui s'est incrusté au fil des années. L'idée, c'est de laisser le béton brut, bien apparent.
 
-Sur les façades en béton apparent, on fait sauter toute la pollution pour retrouver le grain et la teinte d'origine. Le bâtiment retrouve de son cachet, et le béton respire mieux.
+Pour le protéger des salissures, on propose plusieurs finitions transparentes. Si vous voulez, on se charge aussi de les appliquer.
 
-Pour les escaliers ou les accès glissants, on vient rugosifier la surface par sablage. Ça fait un antidérapant naturel, nickel pour sécuriser les zones humides ou exposées aux intempéries.
+#### Anciens sites industriels
 
-Enlever des graffitis sur du béton, ça demande du doigté. On adapte notre pression et notre sable pour gommer les tags sans creuser la matrice du béton.
+Dans les vieilles usines, on coffrait souvent le béton avec des planches. Une fois le béton dégagé, on voit jusqu'aux veines du bois imprimées dedans. Et ça, franchement, c'est de toute beauté.
 
-On tourne aussi pas mal sur la rénovation de piscines. On décape les vieilles peintures cloquées, on ouvre les pores du béton et on vous laisse un support prêt à être repeint ou enduit. C'est la garantie d'une bonne accroche pour la nouvelle étanchéité.
+#### Panneaux de façade préfabriqués et constructions neuves en béton
 
-Sur tous nos chantiers béton, on débarque avec l'équipement adéquat pour faire du beau boulot, proprement et en sécurité.
+Sur un chantier, le béton apparent en voit de toutes les couleurs. Il y a les traces de bottines, les marques de chaînes, les auréoles dues aux infiltrations d'eau, les restes de mousse PU… On enlève tout ça pour retrouver le grain et la teinte d'origine du béton. Tout de suite, ça a plus de cachet et le béton paraît plus chaleureux.
+
+#### Marches antidérapantes
+
+Un escalier en béton bien lisse, dès qu'il est mouillé, ça peut devenir une vraie patinoire. On donne un peu de rugosité aux marches pour que les semelles accrochent mieux.
+
+#### Enlèvement des graffitis
+
+Pour enlever un tag, il faut du doigté. On choisit l'abrasif et on règle la pression en fonction du béton pour enlever la peinture en attaquant le moins possible le support.
+
+#### Sablage de piscines
+
+On décape les anciennes couches de peinture et on reprend les irrégularités du béton. Le bassin est alors prêt à recevoir son nouveau revêtement. C'est plus net, plus facile à garder propre et ça tient mieux dans le temps.
 
 {{< grids/gallery pattern="beton/*.jpg" >}}
