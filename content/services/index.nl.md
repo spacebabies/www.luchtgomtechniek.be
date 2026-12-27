@@ -130,3 +130,5 @@ Waar we aan een trap bezig zijn, ligt er vaak ook een eiken parketvloer of een d
 Eerst bekijken we samen met u de vloer en bespreken we wat u ermee voor ogen hebt. Staan de planken hol of bol? Dat noemen we schoteling. Steken er nagels uit of ontbreken er planken? We spreken ook af wat we met de dorpels en plinten doen.
 
 Na het vlakken en schuren kunnen we een beschermlaag aanbrengen die het natuurlijke karakter van het hout mooi laat uitkomen.
+
+{{< grids/gallery pattern="parket/*.jpg" >}}
