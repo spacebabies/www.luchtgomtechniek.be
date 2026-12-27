@@ -117,3 +117,13 @@ La peinture s’accroche ou il n’est pas question de faire de la poussière su
 Les joints sont à refaire aussi ? On n’a pas de rejointoyeur dans l’équipe, mais on travaille avec des gens du métier qui se chargent de dégarnir les joints et de rejointoyer la façade. Comme ça, on peut s’occuper du chantier de A à Z.
 
 {{< grids/gallery pattern="gevels/*.jpg" >}}
+
+### Parquets et planchers
+
+Quand on vient décaper un escalier, on tombe souvent aussi sur un parquet en chêne ou un plancher en sapin. C’est comme ça qu’on s’est mis à rénover les parquets et les planchers.
+
+Avant de sortir la ponceuse, on fait le tour de la pièce avec vous et on voit ce que vous avez en tête. Les lames se sont creusées ou bombées dans le sens de la largeur ? C’est ce qu’on appelle le tuilage. Il y a des clous qui dépassent ? Des planches qui manquent ? On voit aussi ensemble ce qu’on fait des seuils et des plinthes.
+
+Une fois le bois bien aplani et poncé, on peut appliquer une couche de protection qui fait bien ressortir le veinage naturel du bois.
+
+{{< grids/gallery pattern="parket/*.jpg" >}}
