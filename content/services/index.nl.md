@@ -69,18 +69,30 @@ Voor toepassingen die een hoge hittebestendigheid vereisen, zoals uitlaatsysteme
 
 {{< grids/gallery pattern="powdercoating/*.jpg" >}}
 
-### Betonstralen
+### Beton
 
-**Degelijk Onderhoud en Renovatie.** Betonstralen speelt een belangrijke rol in de renovatie en het onderhoud van diverse betonconstructies. Door de inzet van de juiste straaltechnieken realiseren we een schoon en opgeruwd oppervlak dat bijdraagt aan de levensduur van uw betonconstructies. Ons aanbod omvat een breed scala aan toepassingen: van prefab gevelpanelen en antisliplagen op trappen tot het verwijderen van graffiti en het onderhoud van zwembaden.
+Op vraag van verschillende architecten en aannemers hebben wij ons gespecialiseerd in industrieel luchtgommen. We passen de verfijnde techniek van het luchtgommen met een fijn straalmiddel op grote schaal toe. Zo ontdoen we het beton in voormalige industriële gebouwen van oude pleister, verf en andere ongewenste lagen. Het beton blijft zo in zijn natuurlijke staat zichtbaar.
 
-**Prefab Gevelpanelen**: Wij verwijderen onzuiverheden en herstellen de originele textuur en kleur van zichtbeton, wat de esthetische waarde en duurzaamheid van gebouwen verbetert.
+Als afwerking bieden wij verschillende transparante, vuilwerende lagen aan. Indien gewenst brengen wij die ook zelf aan.
 
-**Antisliplagen**: Door een ruwer oppervlak te creëren op betontrappen, verbeteren we de veiligheid aanzienlijk, vooral in gebieden waar vocht of gladheid een risico vormen.
+#### Industriële sites
 
-**Graffiti Verwijderen**: Ons team gebruikt specifieke straaltechnieken om graffiti zorgvuldig en zonder schade aan het onderliggende beton te verwijderen.
+Bij oude industriële panden werden vaak houten planken als bekisting gebruikt. Na het luchtgommen komt de houtnerf in het beton mooi tot zijn recht. Dat geeft een waanzinnig mooi, natuurlijk resultaat.
 
-**Zwembaden Stralen**: Het verwijderen van oude verflagen en het behandelen van oppervlakteonregelmatigheden bereidt het zwembad voor op een nieuwe coating, wat leidt tot een verbeterde uitstraling, hygiëne en duurzaamheid.
+#### Prefab gevelpanelen en betonnen nieuwbouw
 
-Onze toewijding aan kwaliteit en veiligheid staat voorop bij elk project, waarbij we de nieuwste apparatuur en technieken inzetten om naar optimale resultaten te streven. Ons werk weerspiegelt een diep respect voor het milieu en de veiligheidsnormen, waarbij elk project met precisie en zorg wordt uitgevoerd.
+Bij betonnen nieuwbouw blijven er vaak storende sporen van de bouwwerkzaamheden achter. Denk aan voetstappen, kettingsporen, sporen van waterinsijpeling, purresten en andere vervuiling. Wij verwijderen die onzuiverheden en herstellen de oorspronkelijke textuur en kleur van het zichtbeton. Zo komt het beton mooier tot zijn recht en voelt het warmer aan.
+
+#### Antisliplagen
+
+Door het oppervlak van betonnen trappen ruwer te maken, verbeteren we de veiligheid aanzienlijk, vooral op plaatsen waar de treden door vocht glad kunnen worden.
+
+#### Graffiti verwijderen
+
+Ons team gebruikt specifieke straaltechnieken om graffiti zorgvuldig en met minimale schade aan het onderliggende beton te verwijderen.
+
+#### Zwembaden stralen
+
+We verwijderen oude verflagen en werken oneffenheden weg. Zo bereiden we het zwembad voor op een nieuwe coating die het zwembad mooier, hygiënischer en duurzamer maakt.
 
 {{< grids/gallery pattern="beton/*.jpg" >}}
