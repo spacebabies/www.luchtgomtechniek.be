@@ -96,3 +96,23 @@ Ons team gebruikt specifieke straaltechnieken om graffiti zorgvuldig en met mini
 We verwijderen oude verflagen en werken oneffenheden weg. Zo bereiden we het zwembad voor op een nieuwe coating die het zwembad mooier, hygiënischer en duurzamer maakt.
 
 {{< grids/gallery pattern="beton/*.jpg" >}}
+
+### Gevelreiniging
+
+Wilt u uw gevel opfrissen? Daar kunnen wij u bij helpen. Of u zelf een steiger voorziet of wij die meebrengen, maakt voor ons niks uit.
+
+Voor gevelreiniging gebruiken we het fijnste en zachtste straalmiddel. Zit er kalk of verf op de gevel, dan kunnen we een scherper straalmiddel gebruiken. We stralen daarbij altijd droog omdat dat het mooiste straalbeeld geeft. Een stofdoek aan de steiger is dan ook een must.
+
+#### Blauwsteen en monumentale versieringen
+
+Zit er blauwsteen of een andere steensoort in uw gevel verwerkt? Zelfs als er monumentale versieringen op zitten, is dat doorgaans geen probleem.
+
+Na het stralen spoelen we altijd de hele gevel af met water. Daarna zetten we een hydrofuge die uw gevel langdurig beschermt. Die hebben we speciaal uitgekozen omdat hij ook geschikt is voor monumentale panden.
+
+#### Torbostralen
+
+Zitten er hardnekkige verfresten op de gevel of is stofoverlast uit den boze? Dan kunnen we torbostralen. Dat doen we wel alleen waar het kan, want bij het torbostralen komt er een flinke hoeveelheid slurrie vrij.
+
+#### Voegwerk
+
+Moet de gevel ook opnieuw gevoegd worden? Zelf hebben we geen voegers in dienst. We werken wel samen met enkele vakmensen die de oude voegen uitkappen en de gevel opnieuw voegen. Zo kunnen we uw gevel van begin tot eind aanpakken.
