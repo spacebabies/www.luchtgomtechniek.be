@@ -4,6 +4,8 @@
   <div class="splide__track">
     <ul class="splide__list">
       {{ range .Page.Resources.Match (.Get "pattern") -}}
+        {{ $name := path.BaseName .Name | replaceRE "^[0-9]+-" "" -}}
+        {{ $alt := replace $name "-" " " | strings.FirstUpper -}}
         {{ $img := .Resize "x400" -}}
         {{ $x := sub $img.Width 100 -}}
         {{ $img := $img | images.Filter ( images.Overlay $layer $x 300 ) -}}
@@ -11,7 +13,7 @@
         <li class="splide__slide">
           <picture>
             <source srcset="{{ $webp.RelPermalink }}" type="image/webp">
-            <img src="{{ $img.RelPermalink }}" alt="{{ $img.Title }}" width="{{ $img.Width }}" height="{{ $img.Height }}" loading="lazy">
+            <img src="{{ $img.RelPermalink }}" lang="en" alt="{{ $alt }}" width="{{ $img.Width }}" height="{{ $img.Height }}" loading="lazy">
           </picture>
         </li>
       {{ end -}}

@@ -7,6 +7,7 @@ This is the source code for the static website of Luchtgomtechniek, built with [
 ## Architecture
 
 - **Content Structure:** Uses *headless bundles*. The section order is explicitly defined in `layouts/index.html`.
+- **Gallery photos:** Use English filenames such as `010-restored-wooden-staircase.jpg` in the service folder. The three-digit prefix sets the order. Leave gaps (010, 020, 030) for later additions. Hugo turns the remaining words into English alt text on both sites.
 - **JavaScript Modernization:** The entire JS stack is **ES2020 modules**. Scripts are modularly loaded via Hugo's internal pipes (`assets/js/`).
 - **Maps & Portfolio:** The portfolio aka Realisaties is progressively enhanced, starting from a simple list without JS and a Leaflet map with pins when JS is available.
 - **Privacy & Socials:** Only GDPR-friendly socials are allowed, fetching data from `data/insta-grid.yml` instead of using external scripts.
