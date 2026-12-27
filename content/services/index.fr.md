@@ -91,3 +91,29 @@ Pour enlever un tag, il faut du doigté. On choisit l'abrasif et on règle la pr
 On décape les anciennes couches de peinture et on reprend les irrégularités du béton. Le bassin est alors prêt à recevoir son nouveau revêtement. C'est plus net, plus facile à garder propre et ça tient mieux dans le temps.
 
 {{< grids/gallery pattern="beton/*.jpg" >}}
+
+### Nettoyage de façades et de pierre bleue
+
+Vous voulez donner un coup de frais à toute la façade ou juste faire nettoyer les pierres bleues ? On fait les deux.
+
+#### Nettoyage de la pierre bleue
+
+Les seuils de fenêtre, le soubassement, l’encadrement de la porte d’entrée… On peut s’occuper de ces pierres-là à part ou les nettoyer en même temps que le reste de la façade. Les autres types de pierre et les ornements sculptés sur les bâtiments anciens ne nous posent généralement pas de problème non plus.
+
+#### Nettoyage et protection des façades
+
+Vous avez déjà prévu l’échafaudage ? Parfait. Sinon, on s’en charge.
+
+Pour les façades, on travaille avec l’abrasif le plus fin et le plus doux possible. S’il y a un badigeon de chaux ou de la peinture à faire sauter, on peut passer à un abrasif plus mordant. On travaille à sec parce que c’est comme ça qu’on obtient le plus beau résultat. Et qui dit sablage à sec dit poussière. La bâche anti-poussière sur l’échafaudage, on ne s’en passe pas.
+
+Une fois le sablage terminé, on rince toujours toute la façade à l’eau. Ensuite, on applique un hydrofuge qui la protège pour longtemps. On l’a choisi tout spécialement parce qu’il convient aussi aux bâtiments historiques.
+
+#### Sablage humide au Torbo
+
+La peinture s’accroche ou il n’est pas question de faire de la poussière sur le chantier ? On peut alors sortir le Torbo. Mais il faut que les lieux s’y prêtent. L’eau, l’abrasif et tout ce qu’on décroche du mur, ça fait un fameux paquet de boue !
+
+#### Rejointoyage
+
+Les joints sont à refaire aussi ? On n’a pas de rejointoyeur dans l’équipe, mais on travaille avec des gens du métier qui se chargent de dégarnir les joints et de rejointoyer la façade. Comme ça, on peut s’occuper du chantier de A à Z.
+
+{{< grids/gallery pattern="gevels/*.jpg" >}}
