@@ -8,7 +8,7 @@
   "license": "UNLICENSED",
   "private": true,
   "engines": {
-    "node": ">=18"
+    "node": "^20.19.0 || ^22.13.0 || >=24"
   },
   "dependencies": {
     "@fontsource/open-sans": "^5.3.1",
@@ -18,7 +18,9 @@
     "leaflet": "^1.9.4"
   },
   "devDependencies": {
-    "eslint": "^8.19.0",
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
     "prettier": "^2.5.1"
   },
   "scripts": {
