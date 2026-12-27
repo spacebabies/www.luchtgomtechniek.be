@@ -97,15 +97,19 @@ We verwijderen oude verflagen en werken oneffenheden weg. Zo bereiden we het zwe
 
 {{< grids/gallery pattern="beton/*.jpg" >}}
 
-### Gevelreiniging
+### Gevel- en Blauwsteenreiniging
 
-Wilt u uw gevel opfrissen? Daar kunnen wij u bij helpen. Of u zelf een steiger voorziet of wij die meebrengen, maakt voor ons niks uit.
+Wilt u de hele gevel laten opfrissen of alleen de blauwsteen laten reinigen? Voor allebei kunt u bij ons terecht.
+
+#### Blauwsteen reinigen
+
+Denk aan de dorpels, de plint onderaan de gevel of de omlijsting van de voordeur. We reinigen die apart of nemen ze mee als we de hele gevel onder handen nemen. Ook andere steensoorten en monumentale versieringen vormen doorgaans geen probleem.
+
+#### Gevels reinigen en beschermen
+
+Of u zelf een steiger voorziet of wij die meebrengen, maakt voor ons niks uit.
 
 Voor gevelreiniging gebruiken we het fijnste en zachtste straalmiddel. Zit er kalk of verf op de gevel, dan kunnen we een scherper straalmiddel gebruiken. We stralen daarbij altijd droog omdat dat het mooiste straalbeeld geeft. Een stofdoek aan de steiger is dan ook een must.
-
-#### Blauwsteen en monumentale versieringen
-
-Zit er blauwsteen of een andere steensoort in uw gevel verwerkt? Zelfs als er monumentale versieringen op zitten, is dat doorgaans geen probleem.
 
 Na het stralen spoelen we altijd de hele gevel af met water. Daarna zetten we een hydrofuge die uw gevel langdurig beschermt. Die hebben we speciaal uitgekozen omdat hij ook geschikt is voor monumentale panden.
 
