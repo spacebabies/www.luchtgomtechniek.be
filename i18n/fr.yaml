@@ -8,11 +8,11 @@ button_vcard_text:
 button_vcard_title:
   other: Téléchargez notre vCard
 label_email:
-  other: E-mail
+  other: E-mail (obligatoire)
 label_name:
-  other: Votre nom
+  other: Votre nom (obligatoire)
 label_telephone:
-  other: Numéro de téléphone
+  other: Numéro de téléphone (obligatoire)
 label_short_desc:
   other: Brève description (facultatif)
 label_werk:

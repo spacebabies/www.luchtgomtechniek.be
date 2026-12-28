@@ -1,17 +1,17 @@
-<form netlify name="prijsopgave" method="POST">
+<form netlify name="prijsopgave" method="POST" enctype="multipart/form-data">
     <p><label>
         {{ i18n "label_name" }}
-        <input type="text" name="naam" required maxlength="200">
+        <input type="text" name="naam" autocomplete="name" pattern=".*\S.*" required maxlength="200">
     </label></p>
 
     <p><label>
         {{ i18n "label_email" }}
-        <input type="email" name="email" required maxlength="200">
+        <input type="email" name="email" autocomplete="email" required maxlength="200">
     </label></p>
 
     <p><label>
         {{ i18n "label_telephone" }}
-        <input type="tel" name="telephone" required maxlength="20">
+        <input type="tel" name="telephone" autocomplete="tel" pattern=".*[0-9].*" placeholder="+32 470 12 34 56" required maxlength="20">
     </label></p>
 
     <p><label>
@@ -22,7 +22,7 @@
     <p>
         <label>
             {{ i18n "label_werk" }}
-            <input type="file" name="werk">
+            <input type="file" name="werk" accept="image/*">
         </label>
     </p>
 

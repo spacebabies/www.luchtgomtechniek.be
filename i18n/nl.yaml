@@ -8,11 +8,11 @@ button_vcard_text:
 button_vcard_title:
   other: Onze vCard downloaden
 label_email:
-  other: E-mailadres
+  other: E-mailadres (verplicht)
 label_name:
-  other: Uw naam
+  other: Uw naam (verplicht)
 label_telephone:
-  other: Telefoonnummer
+  other: Telefoonnummer (verplicht)
 label_short_desc:
   other: Korte omschrijving (optioneel)
 label_werk:
