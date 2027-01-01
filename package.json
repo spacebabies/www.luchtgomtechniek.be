@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@fontsource/open-sans": "^5.3.1",
-    "@fontsource/oswald": "^4.5.9",
+    "@fontsource/oswald": "^6.0.1",
     "@fontsource/roboto-slab": "^5.3.1",
     "@splidejs/splide": "^4.1.4",
     "leaflet": "^1.9.4"
